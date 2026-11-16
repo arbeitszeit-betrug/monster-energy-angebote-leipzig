@@ -71,6 +71,10 @@
   {
    "week": "2026-W46",
    "price": null
+  },
+  {
+   "week": "2026-W47",
+   "price": null
   }
  ],
  "spezi": [
@@ -144,6 +148,10 @@
   },
   {
    "week": "2026-W46",
+   "price": null
+  },
+  {
+   "week": "2026-W47",
    "price": null
   }
  ],
@@ -219,6 +227,10 @@
   {
    "week": "2026-W46",
    "price": 0.99
+  },
+  {
+   "week": "2026-W47",
+   "price": null
   }
  ]
 }
