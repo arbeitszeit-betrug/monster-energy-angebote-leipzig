@@ -95,6 +95,10 @@
   {
    "week": "2026-W52",
    "price": null
+  },
+  {
+   "week": "2026-W53",
+   "price": null
   }
  ],
  "spezi": [
@@ -193,6 +197,10 @@
   {
    "week": "2026-W52",
    "price": null
+  },
+  {
+   "week": "2026-W53",
+   "price": null
   }
  ],
  "redbull": [
@@ -290,6 +298,10 @@
   },
   {
    "week": "2026-W52",
+   "price": 0.75
+  },
+  {
+   "week": "2026-W53",
    "price": 0.75
   }
  ]
